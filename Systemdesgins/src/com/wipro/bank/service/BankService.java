@@ -38,7 +38,7 @@ public class BankService {
             System.out.println("Deposited Amount: " + amountDeposited);
 
             float maturityAmount = rd.calculateMaturityAmount(amountDeposited, interest);
-            System.out.println("Maturity Amount: " + maturityAmount);
+            System.out.println("Maturity Amount: " + maturityAmount +"\n");
         } else {
             System.out.println("Invalid data. Cannot calculate.");
         }

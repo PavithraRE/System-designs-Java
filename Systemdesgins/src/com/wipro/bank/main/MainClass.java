@@ -1,27 +1,26 @@
 package com.wipro.bank.main;
 
-import java.util.Scanner;
 import com.wipro.bank.service.BankService;
 
 public class MainClass {
     public static void main(String[] args) {
-        Scanner sc = new Scanner(System.in);
         BankService service = new BankService();
 
-        System.out.print("Enter Principal Amount: ");
-        float principal = sc.nextFloat();
+        System.out.println("Test Case 1\n ");
+        service.calculate(1000, 5, 30, "male");
 
-        System.out.print("Enter Tenure (5 or 10 years): ");
-        int tenure = sc.nextInt();
+    
+        System.out.println("Test Case 2 \n");
+        service.calculate(2000, 10, 28, "female");
 
-        System.out.print("Enter Age: ");
-        int age = sc.nextInt();
+        System.out.println("Test Case 3 \n");
+        service.calculate(5000, 5, 45, "male");
 
-        System.out.print("Enter Gender (male/female): ");
-        String gender = sc.next();
+        System.out.println("Test Case 4\n ");
+        service.calculate(3000, 10, 35, "female");
 
-        service.calculate(principal, tenure, age, gender);
-
-        sc.close();
+        System.out.println("Test Case 5 \n");
+        service.calculate(1500, 5, 25, "male");
     }
 }
+
